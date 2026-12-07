@@ -1,0 +1,14 @@
+[package]
+name = "myers-diff"
+version = "0.1.0"
+edition = "2021"
+description = "A unified diff tool built on Myers' O(ND) algorithm"
+license = "MIT"
+
+[lib]
+name = "myers_diff"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mdiff"
+path = "src/main.rs"
